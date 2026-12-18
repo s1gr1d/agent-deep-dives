@@ -8,6 +8,8 @@ Deep dives on technical topics and framework internals. An AI agent researches a
 
 <!-- Newest first. One line per deep dive. Format: see AGENTS.md. -->
 
+- [Nitro build side](deep-dives/nitro-build/map.md) (2026-12-18): how Nitro v3 and v2 build in CLI, plugin and embedded mode, standalone and inside Nuxt, SolidStart and TanStack Start, with a focus on source maps and a ranked list of Sentry SDK implications.
+
 ## Related approaches
 
 - [simonw/research](https://github.com/simonw/research): one folder per agent-run research project. This repo uses the same idea, with one `deep-dives/<topic>/` folder and one wayfinder map for each topic.
